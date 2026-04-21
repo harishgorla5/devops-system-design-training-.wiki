@@ -1,1 +1,1 @@
-Welcome to the devops-system-design-training- wiki!
+[Day 01](https://github.com/harishgorla5/devops-system-design-training-/wiki/How-System-Works)
