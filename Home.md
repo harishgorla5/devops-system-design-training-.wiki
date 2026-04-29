@@ -7,3 +7,5 @@
 [Day 03](https://github.com/harishgorla5/devops-system-design-training-/wiki/Day-3-%E2%80%90-Linux)
 
 [Day 04](https://github.com/harishgorla5/devops-system-design-training-/wiki/Day-1-%E2%80%93-Git-Basics-&-Local-Repository)
+
+[Day 05](https://github.com/harishgorla5/devops-system-design-training-/wiki/Branching-&-Merging)
