@@ -10,4 +10,4 @@
 
 [Day 05](https://github.com/harishgorla5/devops-system-design-training-/wiki/Branching-&-Merging)
 
-[Day 06](https://github.com/harishgorla5/devops-system-design-training-/issues/4)
+[Day 06](https://github.com/harishgorla5/devops-system-design-training-/issues/4) **# Project 01**
